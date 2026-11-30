@@ -16,3 +16,11 @@ vendor/bundle/
 !.bundle/config
 fastlane/report.xml
 fastlane/README.md
+
+# AI assistant files (Claude Code)
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+**/CLAUDE.md
+**/CLAUDE.local.md
+.mcp.json
